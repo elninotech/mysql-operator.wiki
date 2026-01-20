@@ -2,7 +2,7 @@ Welcome to the mysql-operator wiki!
 
 
 ## Table of contents
- * Getting Started
+ * Installation
  * Configure the operator
  * Operator Overview
 
