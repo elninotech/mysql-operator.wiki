@@ -6,4 +6,6 @@
   * OLM
   * Building from source
   * Uninstalling
+* Configuration
+* Overview
   
