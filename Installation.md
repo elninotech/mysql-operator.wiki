@@ -6,6 +6,9 @@ For this operator its required to have [cert-manager](https://cert-manager.io/do
 # Helm (Reccomended)
 Helm charts are available for this operator:
 ```sh
+# Clone the repo
+$ git clone https://github.com/elninotech/mysql-operator.git
+
 # Install
 $ helm install <appname> ./helm/mysql-operator/ -n <namespace>
 
