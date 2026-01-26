@@ -18,6 +18,9 @@ $ kubectl apply -f config/samples/database_v1alpha1_mysql.yaml
 # Makefile
 If you want to apply the operator manually its also possible to do this with the provided makefile:
 ```sh
+# clone the repo
+$ git clone https://github.com/elninotech/mysql-operator.git
+
 # Create the manifests & Build the images locally 
 $ make generate
 $ make manifests
