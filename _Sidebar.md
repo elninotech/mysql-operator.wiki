@@ -4,7 +4,6 @@
   * [Helm (Recommended)](/elninotech/mysql-operator/wiki/Installation#helm-reccomended)
   * [Makefile](/elninotech/mysql-operator/wiki/Installation#makefile)
   * [Building from source](/elninotech/mysql-operator/wiki/Installation#build-from-source)  
-  * [OLM](/elninotech/mysql-operator/wiki/Installation#olm)
   * [Uninstalling](/elninotech/mysql-operator/wiki/Installation#uninstall)
 * [Configuration](/elninotech/mysql-operator/wiki/Configuration)
 * [Overview](/elninotech/mysql-operator/wiki/Overview)
