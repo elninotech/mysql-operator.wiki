@@ -1,10 +1,11 @@
-This page showcases how to install the MySQL Operator onto a existing MySQL cluster
+This page showcases how to install the MySQL Operator onto a existing Kubernetes cluster:
 
 # Prerequisites
-For this operator its required to have [cert-manager](https://cert-manager.io/docs/installation/) present on the cluster.
+For this operator its required to have [cert-manager](https://cert-manager.io/docs/installation/) present on the cluster. This is needed for the webhook within the operator.
 
 # Helm (Reccomended)
-Helm charts are available for this operator:
+The reccomended option for now is to install the operator via an helm chart. This is the easiest way to manage a installation of the operator. OLM is maybe planned for a future release. But for now the recommendation is to use this option.
+
 ```sh
 # Clone the repo
 $ git clone https://github.com/elninotech/mysql-operator.git
@@ -12,7 +13,7 @@ $ git clone https://github.com/elninotech/mysql-operator.git
 # Install
 $ helm install <appname> ./helm/mysql-operator/ -n <namespace>
 
-# Create MySQL cluster with Custom Resource
+# Create MySQL cluster using example CR
 $ kubectl apply -f config/samples/database_v1alpha1_mysql.yaml
 ```
 # Makefile
@@ -30,7 +31,7 @@ $ make docker-build IMG=<IMAGE>:<TAG> INIT_IMG=<IMAGE>:<TAG>
 # Deploy the operator
 $ make deploy IMG=<IMAGE>:<TAG>
 
-# Create MySQL cluster with Custom Resource
+# Create MySQL cluster using example CR
 $ kubectl apply -f config/samples/database_v1alpha1_mysql.yaml
 ```
 # Uninstall
