@@ -1,4 +1,4 @@
-Welcome to the mysql-operator wiki!
+Welcome to the YAMO wiki!
 
 
 ## Table of contents
