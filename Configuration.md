@@ -45,13 +45,13 @@ apiVersion: database.elnino.tech/v1alpha1
 kind: MySQL
 metadata:
   labels:
-    app.kubernetes.io/name: mysql-operator
+    app.kubernetes.io/name: yamo
     app.kubernetes.io/managed-by: kustomize
   name: mysql-sample
   namespace: mysql-operator-test 
 spec:
  image: percona/percona-server:8.4 # Preferably Percona images (MySQL)
- initImage: ghcr.io/elninotech/mysql-operator/init:latest # Optional: host init image yourself
+ initImage: ghcr.io/elninotech/yet-another-mysql-operator/init:latest # Optional: host init image yourself
  storageClassName: rook-cephfs # Adjust to setup
  storageSize: 10Gi # Default 10Gi scale to desired need.
  port: 3306 # Optional: Change MySQL port
