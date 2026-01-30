@@ -8,10 +8,10 @@ The reccomended option for now is to install the operator via an helm chart. Thi
 
 ```sh
 # Clone the repo
-$ git clone https://github.com/elninotech/mysql-operator.git
+$ git clone https://github.com/elninotech/yet-another-mysql-operator.git
 
 # Install
-$ helm install <appname> ./helm/mysql-operator/ -n <namespace>
+$ helm install <appname> ./helm/yamo/ -n <namespace>
 
 # Create MySQL cluster using example CR
 $ kubectl apply -f config/samples/database_v1alpha1_mysql.yaml
@@ -20,16 +20,10 @@ $ kubectl apply -f config/samples/database_v1alpha1_mysql.yaml
 If you want to apply the operator manually its also possible to do this with the provided makefile:
 ```sh
 # clone the repo
-$ git clone https://github.com/elninotech/mysql-operator.git
-
-# Create the manifests & Build the images locally 
-$ make generate
-$ make manifests
-
-$ make docker-build IMG=<IMAGE>:<TAG> INIT_IMG=<IMAGE>:<TAG>
+$ git clone https://github.com/elninotech/yet-another-mysql-operator.git
 
 # Deploy the operator
-$ make deploy IMG=<IMAGE>:<TAG>
+$ make deploy ghcr.io/elninotech/yet-another-mysql-operator:latest
 
 # Create MySQL cluster using example CR
 $ kubectl apply -f config/samples/database_v1alpha1_mysql.yaml
